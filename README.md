@@ -5,6 +5,7 @@
 ## 数据结构（Data Structure）
 
 - [并查集 DSU](./data-structure/DSU.cpp)
+- [树状数组 Fenwick Tree](./data-structure/FenwickTree.cpp)
 
 ## 图论（Graph Theory）
 
